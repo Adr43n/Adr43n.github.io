@@ -1,7 +1,10 @@
 <!DOCTYPE html>
+<html lang="fr">
 <head>
-    <meta content="text/html ; charset=utf-8">
-    <title>Portfolio</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfolio d'Adrien Basset, étudiant en BUT Informatique (données), à la recherche d'un stage en data / IA dès mars 2027.">
+    <title>Adrien Basset · Portfolio data / IA</title>
     <link href="style.css" rel="Stylesheet" type="text/css">
 </head>
 <body>
@@ -16,18 +19,19 @@
     <section id="home">
         <h1>Présentation Générale</h1>
         <p>
-            Étudiant en informatique, intéressé par le développement logiciel
-            et la conception de solutions simples et efficaces.
+            Étudiant en 3<sup>e</sup> année de BUT Informatique (parcours données) à l'IUT de Toulouse,
+            j'aime transformer des données brutes en outils utiles : collecte, nettoyage, modèles
+            de machine learning et tableaux de bord.
         </p>
         <p>
-            Je suis actuellement à la recherche d’un stage ou d’un contrat
-            professionnalisant.
+            Je recherche un <strong>stage en data / IA</strong> à partir de <strong>mars 2027</strong>,
+            pour 10 à 16 semaines.
         </p>
 
         <div class="buttons">
             <a href="https://github.com/Adr43n" target="_blank">GitHub</a>
             <a href="https://www.linkedin.com/in/adrien-basset-911720384/" target="_blank">LinkedIn</a>
-            <a href="assets\cv\cv.pdf" target="_blank">CV</a>
+            <a href="assets/cv/cv.pdf" target="_blank">CV</a>
         </div>
     </section>
     <section id="Projets">
@@ -36,6 +40,53 @@
                 Projets
             </h2>
             <div class="projet-grid">
+                <!-- Agent IA -->
+                <div class="projet-card">
+                    <img src="assets/img/agent-ia.png" alt="Schéma de l'agent IA Open Food Facts">
+                    <h3>Agent IA Open Food Facts</h3>
+                    <p>
+                        Agent qui répond aux questions sur des produits alimentaires : il choisit ses outils
+                        (recherche sémantique RAG, SQL, API Open Food Facts, calcul du Nutri-Score) puis rédige
+                        une réponse justifiée avec Mistral. Projet de groupe, SAÉ S4.
+                    </p>
+                    <p class="tech">Python · LangChain · FAISS · Mistral · SQLite</p>
+                    <a href="https://github.com/Adr43n/agent-ia-openfoodfacts" target="_blank" class="github-project-link">
+                        <span>Voir le projet sur GitHub →</span>
+                    </a>
+                </div>
+
+                <!-- Machine learning -->
+                <div class="projet-card">
+                    <img src="assets/img/ml-cancer-sein.png" alt="Comparaison de six modèles de classification">
+                    <h3>Classification du cancer du sein</h3>
+                    <p>
+                        Pipeline de machine learning de bout en bout : préparation des données, comparaison de
+                        six modèles et évaluation orientée dépistage. Le SVM linéaire atteint 98,2 % d'exactitude
+                        sans aucune fausse alerte.
+                    </p>
+                    <p class="tech">Python · pandas · scikit-learn</p>
+                    <a href="https://github.com/Adr43n/hackathon-ml-cancer-sein" target="_blank" class="github-project-link">
+                        <span>Voir le projet sur GitHub →</span>
+                    </a>
+                </div>
+
+                <!-- Dashboard JS -->
+                <div class="projet-card">
+                    <a href="https://dehbi-basset.alwaysdata.net/" target="_blank">
+                        <img src="assets/img/dashboard-stackoverflow.png" alt="Aperçu du tableau de bord Stack Overflow 2023">
+                    </a>
+                    <h3>Dashboard Stack Overflow 2023</h3>
+                    <p>
+                        Tableau de bord web interactif sur les revenus et les technologies des développeurs,
+                        avec six graphiques filtrables. Réalisé en binôme.
+                        <a href="https://dehbi-basset.alwaysdata.net/" target="_blank">Voir le site en ligne</a>.
+                    </p>
+                    <p class="tech">JavaScript · jQuery · Chart.js</p>
+                    <a href="https://github.com/Adr43n/dashboard-stackoverflow-2023" target="_blank" class="github-project-link">
+                        <span>Voir le projet sur GitHub →</span>
+                    </a>
+                </div>
+
                 <!-- Projet 1-->
                  <div class="projet-card">
                     <img src="assets/img/accueil.jpg" alt="Page d'accueil - Gestion de location">
@@ -53,7 +104,7 @@
                         D’autres fonctionnalités utiles sont intégrées pour faciliter la gestion.
                     </p>
 
-                    <p class="tech">Java · PL/SQL · JavaFX · </p>
+                    <p class="tech">Java · Swing · Oracle SQL · PL/SQL</p>
                     
                     <a href="https://github.com/Adr43n/ProjetLocation" target="_blank" class="github-project-link">
                         <img src="assets/img/Location-Github.png" alt="Voir le projet sur GitHub" class="github-project-img">
@@ -72,9 +123,9 @@
                         Gestion équipe de foot
                     </h3>
                     <p>
-                        Site web d'une gestion d'équipe de foot réaliser en binôme dans un cadre académique.
+                        Application web de gestion d'équipe de foot réalisée en binôme : effectif, feuilles de match et statistiques.
                     </p>
-                    <p class="tech">HTML · CSS · PHP</p>
+                    <p class="tech">PHP · MVC · MySQL</p>
                     <a href="https://github.com/Adr43n/ProjetPHP" target="_blank" class="github-project-link">
                         <img src="assets/img/projetPHP.png" alt="Voir projet sur github" class="github-project-img">
                         <span>
@@ -100,23 +151,23 @@
         <div class="skills-container">
 
             <div class="skill-category">
-                <h3>Langages</h3>
-                <p>Java, Python, C, JavaScript, PHP, HTML, CSS, SQL</p>
-            </div>
-
-            <div class="skill-category">
-                <h3>Outils</h3>
-                <p>Git, GitHub, Docker, Linux, Postman</p>
+                <h3>Data &amp; IA</h3>
+                <p>Python (pandas, scikit-learn), Keras / TensorFlow, LangChain (RAG), Power BI, Talend, KNIME</p>
             </div>
 
             <div class="skill-category">
                 <h3>Bases de données</h3>
-                <p>SQL, PL/SQL, modélisation relationnelle</p>
+                <p>SQL, PostgreSQL, MySQL, Oracle PL/SQL, MongoDB, Neo4j</p>
             </div>
 
             <div class="skill-category">
-                <h3>Autres</h3>
-                <p>UML, méthodes Agile, tests unitaires (JUnit)</p>
+                <h3>Langages</h3>
+                <p>Python, SQL, Java, JavaScript, PHP, C</p>
+            </div>
+
+            <div class="skill-category">
+                <h3>Outils</h3>
+                <p>Git / GitHub, Docker, pytest, Linux, Windows</p>
             </div>
 
         </div>
@@ -128,7 +179,7 @@
 
         <div class="contact-container">
 
-            <a href="https://www.linkedin.com/in/adrien-basset" target="_blank" class="contact-item">
+            <a href="https://www.linkedin.com/in/adrien-basset-911720384/" target="_blank" class="contact-item">
                 <img src="assets/img/linkedin.png" alt="LinkedIn">
                 <p>LinkedIn</p>
             </a>
@@ -143,16 +194,12 @@
                 <p>Email</p>
             </a>
 
-            <a href="tel:+33780567020" class="contact-item">
-                <img src="assets/img/phone.png" alt="Téléphone">
-                <p>Téléphone</p>
-            </a>
-
         </div>
 
     </section>
     
+    <footer>
+        © 2026 Adrien Basset — Portfolio
+    </footer>
 </body>
-<footer>
-© 2026 Adrien Basset — Portfolio
-</footer>
+</html>
